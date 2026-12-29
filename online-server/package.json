@@ -1,0 +1,11 @@
+{
+  "name": "sarzamin-online-server",
+  "version": "1.0.0",
+  "private": true,
+  "main": "online-server/server.js",
+  "scripts": {
+    "start": "node online-server/server.js",
+    "test": "node online-server/test.js"
+  },
+  "engines": { "node": ">=20" }
+}
